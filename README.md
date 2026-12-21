@@ -1,22 +1,62 @@
-# Enterprise-Campus-Network
-Created an Enterprise Campus Network to test and demonstrate CCNA networking concepts. Implemented multiple VLANs, Inter-VLAN Routing, DHCP with an 8-hour lease, EIGRP, Default Routing, VRRP for Layer 3 redundancy, STP for Layer 2 redundancy, Port Security, NAT, and PAT with end-to-end connectivity testing.
+# Enterprise Campus Network Project
 
-1. VLAN & Inter-VLAN Routing
+## Overview
 
-Implemented multiple VLANs for network segmentation and configured Inter-VLAN Routing to enable communication between different VLANs.
+Designed and implemented an Enterprise Campus Network using EVE-NG, connecting a Head Office (HQ) with two branch offices through private point-to-point WAN leased-line links.
 
-2. EIGRP & Default Routing
+The project demonstrates enterprise network design, routing, switching, redundancy and centralized firewall security using FortiGate.
 
-Configured EIGRP with AS 10 for dynamic routing between network segments and implemented default routing for external network connectivity.
+## Key Implementations
 
-3. DHCP & IP Address Management
+### 1. Network Design & Routing
+- Designed the network topology based on enterprise requirements.
+- Planned IP addressing and subnetting for HQ, branches and DMZ.
+- Configured VLANs and Inter-VLAN Routing.
+- Implemented OSPF for dynamic routing between HQ and both branches.
+- Configured redundant WAN links and centralized Internet access.
 
-Configured a DHCP server for automatic IP address allocation and implemented an 8-hour DHCP lease time for client devices.
+### 2. Switching & Redundancy
+- Implemented dual Layer 3 core switches at HQ.
+- Configured primary and secondary gateway roles.
+- Configured EtherChannel between core switches and branch switching infrastructure.
+- Implemented STP and BPDU Guard at HQ.
+- Configured Port Security across HQ and branch access switches.
 
-4. STP & VRRP Redundancy
+### 3. FortiGate Firewall & Security
+- Integrated FortiGate as the centralized perimeter firewall.
+- Configured firewall security policies.
+- Implemented NAT/PAT for Internet connectivity.
+- Configured a separate DMZ network for the web server.
+- Implemented VIP for external web server access.
+- Configured WAN traffic shaping and firewall monitoring.
+- Enabled Internet connectivity for both branches through HQ.
 
-Implemented STP for Layer 2 redundancy and VRRP for Layer 3 gateway redundancy to improve network availability and prevent connectivity failures.
+## Network Architecture
 
-5. NAT/PAT & Port Security
+- **HQ:** Core switches, access switches, WAN router and FortiGate firewall.
+- **Branch 1:** WAN router, access switching and Management, Staff and Guest VLANs.
+- **Branch 2:** WAN router, access switching and Management, Staff and Guest VLANs.
+- **DMZ:** Dedicated web server network.
 
-Configured NAT/PAT for communication between private and external networks and implemented Port Security to control access to switch ports.
+## Technologies Used
+
+EVE-NG, Cisco IOS, FortiGate, OSPF, VLANs, Inter-VLAN Routing, EtherChannel, STP, BPDU Guard, Port Security, NAT/PAT, VIP and DMZ.
+
+## Project Screenshots
+
+Add the following screenshots:
+- Enterprise network topology.
+- FortiGate firewall dashboard.
+- OSPF and routing verification.
+- EtherChannel and VLAN verification.
+- Firewall policies and connectivity testing.
+
+## Future Enhancements
+
+- FortiGate Active-Passive High Availability.
+- Dual ISP redundancy.
+- Advanced firewall security profiles.
+- Centralized logging and network monitoring.
+
+**Project Type:** Enterprise Network Infrastructure & Network Security  
+**Lab Platform:** EVE-NG
